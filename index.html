@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freedom Holidays — Switzerland Packages from India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-base: #eef4fa;
+      --ink-dark: #0f2033;
+      --ink-muted: #42566d;
+      --accent-red: #d91e2a;
+      --accent-red-hover: #b81520;
+      --accent-wa: #16a34a;
+      --accent-wa-hover: #15803d;
+      --border-glass: rgba(255, 255, 255, 0.58);
+      --glass-card: rgba(255, 255, 255, 0.58);
+      --glass-card-hover: rgba(255, 255, 255, 0.78);
+      --glass-pill: rgba(255, 255, 255, 0.64);
+      --shadow-glass: 0 12px 32px rgba(15, 32, 51, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+      --radius-card: 22px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-dark);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(217, 30, 42, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(14, 116, 144, 0.12), transparent 42%),
+        linear-gradient(180deg, #e9f1f8 0%, #f5f8fc 48%, #ebf1f7 100%);
+      line-height: 1.5;
+      padding-bottom: 84px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Liquid Glass Utility */
+    .glass-panel {
+      background: var(--glass-card);
+      backdrop-filter: blur(18px) saturate(165%);
+      -webkit-backdrop-filter: blur(18px) saturate(165%);
+      border: 1px solid var(--border-glass);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .glass-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: var(--radius-pill);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .glass-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .glass-btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, rgba(217, 30, 42, 0.92), rgba(185, 20, 32, 0.95));
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(217, 30, 42, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, rgba(224, 36, 48, 0.98), rgba(168, 16, 26, 0.98));
+    }
+
+    .btn-call {
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink-dark);
+      box-shadow: 0 6px 16px rgba(15, 32, 51, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, rgba(22, 163, 74, 0.92), rgba(21, 128, 61, 0.96));
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+
+    /* Minimal Header (No Nav Menu) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.68);
+      backdrop-filter: blur(20px) saturate(170%);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+    }
+
+    .header-inner {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink-dark);
+    }
+
+    .swiss-emblem {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-red);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(217, 30, 42, 0.28);
+      flex-shrink: 0;
+    }
+
+    .swiss-emblem svg {
+      width: 18px;
+      height: 18px;
+      fill: #ffffff;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s ease;
+    }
+
+    .header-actions.scrolled-hidden {
+      opacity: 0;
+      transform: translateY(-8px);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .header-actions .glass-btn {
+      padding: 9px 15px;
+      font-size: 0.86rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 580px;
+      display: flex;
+      align-items: center;
+      padding: 44px 0 54px;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1530122037265-a5aff91c1d73?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center 42%;
+      animation: kenBurns 24s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+
+    @keyframes kenBurns {
+      0% {
+        transform: scale(1) translate3d(0, 0, 0);
+      }
+      100% {
+        transform: scale(1.07) translate3d(-1.5%, -1%, 0);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-copy {
+      color: #ffffff;
+      text-shadow: 0 2px 16px rgba(8, 18, 30, 0.72), 0 1px 3px rgba(0, 0, 0, 0.65);
+    }
+
+    .offer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: rgba(15, 32, 51, 0.42);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.5rem, 4.6vw, 4rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.01em;
+      margin-bottom: 14px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1rem, 1.4vw, 1.18rem);
+      font-weight: 500;
+      max-width: 520px;
+      margin-bottom: 20px;
+      color: rgba(255, 255, 255, 0.96);
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .hero-points li {
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 32, 51, 0.36);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      color: #ffffff;
+    }
+
+    /* ~90% Transparent Hero Form Card */
+    .hero-form-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px) saturate(130%);
+      -webkit-backdrop-filter: blur(6px) saturate(130%);
+      border: 1px solid rgba(255, 255, 255, 0.48);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: 0 14px 34px rgba(10, 22, 36, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      color: #ffffff;
+    }
+
+    .hero-form-card h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 4px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-form-card .form-sub {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.94);
+      margin-bottom: 16px;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: #ffffff;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .form-control::placeholder {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .form-control:focus {
+      border-color: #ffffff;
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .form-control option {
+      background: #13263a;
+      color: #ffffff;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px 18px;
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    .form-note {
+      margin-top: 10px;
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.9);
+      text-align: center;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .form-success {
+      display: none;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(22, 163, 74, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      color: #ffffff;
+      font-size: 0.88rem;
+      margin-top: 10px;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Trust Bar */
+    .trust-section {
+      padding: 26px 0 10px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: var(--radius-card);
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 6px 10px;
+    }
+
+    .trust-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink-dark);
+    }
+
+    .trust-label {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .payment-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .payment-pills span {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 32, 51, 0.1);
+      color: var(--ink-dark);
+    }
+
+    /* Section Headings */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark);
+    }
+
+    .section-sub {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    /* Filter Tabs */
+    .filter-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px;
+      border-radius: var(--radius-pill);
+    }
+
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      background: transparent;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--ink-dark);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 32, 51, 0.18);
+    }
+
+    /* Package Cards */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pkg-card {
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, background 0.22s ease;
+    }
+
+    .pkg-card:hover {
+      transform: translateY(-4px);
+      background: var(--glass-card-hover);
+    }
+
+    .pkg-img {
+      height: 185px;
+      width: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .pkg-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .pkg-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-red);
+      margin-bottom: 6px;
+    }
+
+    .pkg-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .pkg-route {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .pkg-inclusions {
+      list-style: none;
+      font-size: 0.82rem;
+      color: var(--ink-dark);
+      margin-bottom: 16px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .pkg-inclusions li::before {
+      content: "✓ ";
+      color: var(--accent-wa);
+      font-weight: 700;
+    }
+
+    .pkg-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid rgba(15, 32, 51, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pkg-price-label {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .pkg-price {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .pkg-cta {
+      padding: 9px 15px;
+      font-size: 0.82rem;
+    }
+
+    /* Why Choose Us (4 USPs) */
+    .usp-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .usp-card {
+      padding: 20px;
+      border-radius: var(--radius-card);
+    }
+
+    .usp-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .usp-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .usp-proof {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    /* Social Proof */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .review-photo {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .review-body {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .review-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.84rem;
+    }
+
+    .stars {
+      color: #d97706;
+      letter-spacing: 1px;
+    }
+
+    .review-quote {
+      font-size: 0.86rem;
+      color: var(--ink-dark);
+      margin-bottom: 12px;
+      flex: 1;
+    }
+
+    .review-meta {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* FAQs */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 16px 20px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--ink-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 16px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      transition: transform 0.2s ease;
+    }
+
+    /* Compact Footer */
+    .site-footer {
+      padding: 30px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.7);
+      background: rgba(255, 255, 255, 0.52);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      margin-top: 8px;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--ink-dark);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* Floating Bottom-Right Call & WhatsApp on Scroll Down */
+    .floating-contact {
+      position: fixed;
+      right: 20px;
+      bottom: 84px;
+      z-index: 65;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      opacity: 0;
+      transform: translateY(16px);
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s ease;
+    }
+
+    .floating-contact.visible {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    @media (min-width: 768px) {
+      .floating-contact {
+        bottom: 24px;
+      }
+    }
+
+    .floating-contact .glass-btn {
+      padding: 11px 16px;
+      font-size: 0.84rem;
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 70;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(18px) saturate(170%);
+      -webkit-backdrop-filter: blur(18px) saturate(170%);
+      border-top: 1px solid rgba(255, 255, 255, 0.75);
+      gap: 8px;
+    }
+
+    @media (max-width: 767px) {
+      .mobile-sticky-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1.2fr;
+      }
+
+      .mobile-sticky-bar .glass-btn {
+        padding: 10px 8px;
+        font-size: 0.8rem;
+      }
+
+      .header-actions .btn-label {
+        display: none;
+      }
+    }
+
+    /* Modal Backdrop */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(10, 20, 34, 0.55);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 470px;
+      border-radius: var(--radius-card);
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 24px 60px rgba(10, 20, 34, 0.3);
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-box .form-control {
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink-dark);
+      border-color: rgba(15, 32, 51, 0.18);
+    }
+
+    .modal-box .form-control::placeholder {
+      color: #64748b;
+    }
+
+    .modal-box .form-control option {
+      background: #ffffff;
+      color: var(--ink-dark);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: rgba(15, 32, 51, 0.08);
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.15rem;
+      cursor: pointer;
+      color: var(--ink-dark);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid,
+      .usp-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .packages-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .trust-grid,
+      .packages-grid,
+      .usp-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Header: Brand, Click-to-Call, WhatsApp (No Menu) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Freedom Holidays Home">
+        <span class="swiss-emblem" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6V4z" />
+          </svg>
+        </span>
+        <span class="brand-name">Freedom Holidays</span>
+      </a>
+
+      <div id="headerActions" class="header-actions">
+        <a href="tel:+912261234567" class="glass-btn btn-call">
+          <span>📞</span>
+          <span class="btn-label">+91 22 6123 4567</span>
+        </a>
+        <a
+          href="https://wa.me/919820112233?text=Hi%20Freedom%20Holidays%2C%20please%20share%20Switzerland%20itinerary%20details."
+          target="_blank"
+          rel="noopener"
+          class="glass-btn btn-wa"
+        >
+          <span>💬</span>
+          <span class="btn-label">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="hero-bg" role="img" aria-label="Swiss Alps snow peaks and green valley"></div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <div class="offer-pill">⏳ Early Bird 2027: Save ₹15,000/couple · Lock slots by 20 Dec 2026</div>
+        <h1 class="hero-title">Discover <em>Switzerland</em>, Designed for India</h1>
+        <p class="hero-subtitle">
+          Scenic mountain trains, Indian meals, and smooth Schengen visa guidance — crafted for unhurried Swiss holidays.
+        </p>
+        <ul class="hero-points">
+          <li>✓ Swiss Travel Pass Included</li>
+          <li>✓ Veg &amp; Jain Dining Options</li>
+          <li>✓ End-to-End Visa Support</li>
+        </ul>
+      </div>
+
+      <!-- ~90% Transparent Lead Capture Form -->
+      <div class="hero-form-card">
+        <h2>Get Your <em>Swiss Plan</em></h2>
+        <p class="form-sub">Custom day-by-day plan &amp; INR quote in 15 mins.</p>
+
+        <form id="heroLeadForm">
+          <div class="form-group">
+            <label for="heroName">Full Name *</label>
+            <input id="heroName" type="text" class="form-control" placeholder="e.g. Ananya Nair" required />
+          </div>
+
+          <div class="form-group">
+            <label for="heroPhone">WhatsApp / Mobile (+91) *</label>
+            <input
+              id="heroPhone"
+              type="tel"
+              class="form-control"
+              placeholder="+91 98201 12233"
+              pattern="^(\+91[\-\s]?)?[6-9]\d{9}$"
+              required
+            />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="heroCity">Departure City</label>
+              <select id="heroCity" class="form-control">
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi NCR">Delhi NCR</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kochi">Kochi</option>
+                <option value="Ahmedabad">Ahmedabad</option>
+                <option value="Pune">Pune</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="heroType">Traveller Type</label>
+              <select id="heroType" class="form-control">
+                <option value="Couple">Couple</option>
+                <option value="Family">Family</option>
+                <option value="Ski/Winter">Ski / Winter</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="glass-btn btn-primary submit-btn">
+            Get My Free Itinerary
+          </button>
+          <p class="form-note">100% free consultation · No spam calls.</p>
+          <div id="heroSuccess" class="form-success">
+            Dhanyawad! Your custom Switzerland itinerary request is received. Our specialist will reach out on WhatsApp shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <div class="trust-section">
+    <div class="container">
+      <div class="glass-panel trust-grid">
+        <div class="trust-item">
+          <span class="trust-value">4.9 ★ (4,800+ Travellers)</span>
+          <span class="trust-label">Verified Indian holidaymakers</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-value">Switzerland Travel Certified</span>
+          <span class="trust-label">Best Alpine Specialist Award</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-value">11+ Years in India</span>
+          <span class="trust-label">Dedicated Europe desk</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-value">Flexible INR Payments</span>
+          <div class="payment-pills">
+            <span>UPI</span>
+            <span>NEFT / RTGS</span>
+            <span>HDFC</span>
+            <span>ICICI</span>
+            <span>Visa / MC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Filtered Packages -->
+  <section id="packages">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Popular Switzerland Packages</h2>
+          <p class="section-sub">Filter by travel style — click any package to request a tailored quote.</p>
+        </div>
+
+        <div class="glass-panel filter-tabs" role="tablist" aria-label="Filter packages by traveller type">
+          <button type="button" class="tab-btn active" data-filter="all">All (6)</button>
+          <button type="button" class="tab-btn" data-filter="Couple">Couple</button>
+          <button type="button" class="tab-btn" data-filter="Family">Family</button>
+          <button type="button" class="tab-btn" data-filter="Ski/Winter">Ski/Winter</button>
+        </div>
+      </div>
+
+      <div class="packages-grid" id="packagesGrid">
+        <!-- 1. Couple -->
+        <article class="glass-panel pkg-card" data-category="Couple">
+          <img
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+            alt="Alpine lakes and mountains for romantic Switzerland trip"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>6 Nights / 7 Days</span>
+              <span>COUPLE</span>
+            </div>
+            <h3 class="pkg-title">Alpine Romance Escape</h3>
+            <p class="pkg-route">Zurich (2N) · Lucerne (2N) · Interlaken (2N)</p>
+            <ul class="pkg-inclusions">
+              <li>4★ lakeside &amp; mountain stays with breakfast</li>
+              <li>Swiss Travel Pass + Jungfraujoch excursion</li>
+              <li>Lake Lucerne cruise &amp; airport transfers</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹1,68,000</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Alpine Romance Escape (6N/7D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Couple -->
+        <article class="glass-panel pkg-card" data-category="Couple">
+          <img
+            src="https://images.unsplash.com/photo-1515859210997-db24266525f5?auto=format&fit=crop&w=900&q=80"
+            alt="Glacier Express panoramic train ride in Switzerland"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>7 Nights / 8 Days</span>
+              <span>COUPLE</span>
+            </div>
+            <h3 class="pkg-title">Glacier &amp; Lake Trails</h3>
+            <p class="pkg-route">Montreux (2N) · Zermatt (3N) · Lucerne (2N)</p>
+            <ul class="pkg-inclusions">
+              <li>Glacier Express panoramic train seats</li>
+              <li>Gornergrat view of Matterhorn</li>
+              <li>Lavaux vineyard walk &amp; visa filing support</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹2,04,500</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Glacier & Lake Trails (7N/8D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Family -->
+        <article class="glass-panel pkg-card" data-category="Family">
+          <img
+            src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+            alt="Scenic mountain peaks for family holiday in Switzerland"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>7 Nights / 8 Days</span>
+              <span>FAMILY</span>
+            </div>
+            <h3 class="pkg-title">Family Swiss Highlights</h3>
+            <p class="pkg-route">Zurich (2N) · Lucerne (3N) · Interlaken (2N)</p>
+            <ul class="pkg-inclusions">
+              <li>Family rooms + daily Indian/veg dinner option</li>
+              <li>Mt. Titlis Rotair cable car &amp; Chocolate Train</li>
+              <li>Kids under 12 travel free on Swiss Family Card</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹1,54,000</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Family Swiss Highlights (7N/8D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Family -->
+        <article class="glass-panel pkg-card" data-category="Family">
+          <img
+            src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=900&q=80"
+            alt="Traditional Swiss mountain village in summer"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>8 Nights / 9 Days</span>
+              <span>FAMILY</span>
+            </div>
+            <h3 class="pkg-title">Grand Alpine Family Tour</h3>
+            <p class="pkg-route">Geneva (2N) · Zermatt (2N) · Lucerne (4N)</p>
+            <ul class="pkg-inclusions">
+              <li>Easy-paced rail routes suited for seniors &amp; kids</li>
+              <li>Rhine Falls boat ride &amp; Swiss Transport Museum</li>
+              <li>Travel insurance &amp; 24×7 India WhatsApp desk</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹1,82,000</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Grand Alpine Family Tour (8N/9D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Ski/Winter -->
+        <article class="glass-panel pkg-card" data-category="Ski/Winter">
+          <img
+            src="https://images.unsplash.com/photo-1551524559-8fd1e662c49e?auto=format&fit=crop&w=900&q=80"
+            alt="Snowy alpine ski slope in Switzerland"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>6 Nights / 7 Days</span>
+              <span>SKI / WINTER</span>
+            </div>
+            <h3 class="pkg-title">Snow &amp; Beginner Ski Getaway</h3>
+            <p class="pkg-route">St. Moritz (3N) · Davos (3N)</p>
+            <ul class="pkg-inclusions">
+              <li>3-day beginner ski pass &amp; gear rental support</li>
+              <li>Ski-in / near-lift hotel stays + heated boot room</li>
+              <li>Bernina Express winter panorama rail ticket</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹1,89,000</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Snow & Beginner Ski Getaway (6N/7D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Ski/Winter -->
+        <article class="glass-panel pkg-card" data-category="Ski/Winter">
+          <img
+            src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80"
+            alt="Winter snow peaks in the Swiss Alps"
+            class="pkg-img"
+          />
+          <div class="pkg-body">
+            <div class="pkg-meta">
+              <span>7 Nights / 8 Days</span>
+              <span>SKI / WINTER</span>
+            </div>
+            <h3 class="pkg-title">Winter Alps &amp; Hot Springs</h3>
+            <p class="pkg-route">Engelberg (3N) · Zermatt (4N)</p>
+            <ul class="pkg-inclusions">
+              <li>Snow tubing, sledging &amp; alpine spa access</li>
+              <li>Matterhorn glacier paradise cable pass</li>
+              <li>Winter-ready itinerary with weather backup</li>
+            </ul>
+            <div class="pkg-footer">
+              <div>
+                <div class="pkg-price-label">Starting per person</div>
+                <div class="pkg-price">₹2,12,000</div>
+              </div>
+              <button
+                type="button"
+                class="glass-btn btn-primary pkg-cta open-quote-btn"
+                data-pkg="Winter Alps & Hot Springs (7N/8D)"
+              >
+                Get Quote
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us: 4 USPs with Proof -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Why Book With Freedom Holidays</h2>
+          <p class="section-sub">Practical protection and local Indian support at every step.</p>
+        </div>
+      </div>
+
+      <div class="usp-grid">
+        <div class="glass-panel usp-card">
+          <div class="usp-icon">🛡️</div>
+          <h3 class="usp-title">99.2% Schengen Visa Accuracy</h3>
+          <p class="usp-proof">Document checklist audit and VFS appointment scheduling by our in-house visa team before submission.</p>
+        </div>
+
+        <div class="glass-panel usp-card">
+          <div class="usp-icon">⏱️</div>
+          <h3 class="usp-title">24×7 WhatsApp Concierge</h3>
+          <p class="usp-proof">Direct access to an active duty coordinator in India &amp; Europe who rebooks missed trains or delays within 15 minutes.</p>
+        </div>
+
+        <div class="glass-panel usp-card">
+          <div class="usp-icon">🍛</div>
+          <h3 class="usp-title">Verified Veg &amp; Jain Meals</h3>
+          <p class="usp-proof">Pre-mapped vegetarian and Jain restaurants near your hotel and rail stops so you never hunt for food.</p>
+        </div>
+
+        <div class="glass-panel usp-card">
+          <div class="usp-icon">🚆</div>
+          <h3 class="usp-title">Transparent INR Pricing</h3>
+          <p class="usp-proof">Official Swiss Travel Passes and mountain tickets booked upfront with zero hidden local service markups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof: 3 Short Reviews -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Traveller Stories From India</h2>
+          <p class="section-sub">Recent Switzerland trips planned by our specialists.</p>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="glass-panel review-card">
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain lake scenery from a couple trip"
+            class="review-photo"
+          />
+          <div class="review-body">
+            <div class="review-top">
+              <strong>Rohan &amp; Priya Kulkarni</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="review-quote">
+              “Every train connection and hotel check-in in Lucerne and Zermatt worked seamlessly. Saved us hours of planning.”
+            </p>
+            <div class="review-meta">Mumbai · Oct 2026</div>
+          </div>
+        </article>
+
+        <article class="glass-panel review-card">
+          <img
+            src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80"
+            alt="Scenic lake and hills for a family holiday"
+            class="review-photo"
+          />
+          <div class="review-body">
+            <div class="review-top">
+              <strong>Siddharth Menon</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="review-quote">
+              “Travelling with my parents and 8-year-old felt effortless. Jain dinner spots near our station were pre-confirmed.”
+            </p>
+            <div class="review-meta">Kochi · Aug 2026</div>
+          </div>
+        </article>
+
+        <article class="glass-panel review-card">
+          <img
+            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+            alt="Starry alpine peaks on a winter trip"
+            class="review-photo"
+          />
+          <div class="review-body">
+            <div class="review-top">
+              <strong>Kavita &amp; Devansh Shah</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="review-quote">
+              “Great beginner ski advice in St. Moritz and instant WhatsApp help when fog shifted our peak timing by a day.”
+            </p>
+            <div class="review-meta">Bengaluru · Feb 2026</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section id="faqs">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-sub">Quick answers on visas, seasons, budget, inclusions, and cancellations.</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <div class="glass-panel faq-item open">
+          <button type="button" class="faq-q">
+            <span>How does the Swiss Schengen visa process work from India?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            We provide a tailored document checklist, flight/hotel bookings, travel insurance, and VFS slot guidance. Apply 6–8 weeks before departure.
+          </div>
+        </div>
+
+        <div class="glass-panel faq-item">
+          <button type="button" class="faq-q">
+            <span>What is the best time of year to visit Switzerland?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            April to October is ideal for green valleys, lake cruises, and mountain peaks. December to March is best for snow play, sledging, and skiing.
+          </div>
+        </div>
+
+        <div class="glass-panel faq-item">
+          <button type="button" class="faq-q">
+            <span>What budget should I plan for a 7-day Switzerland trip?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Packages typically start around ₹1.54 Lakh to ₹2.12 Lakh per person depending on hotel category, season, and rail/mountain passes; flights and visas can be quoted clearly upfront.
+          </div>
+        </div>
+
+        <div class="glass-panel faq-item">
+          <button type="button" class="faq-q">
+            <span>What is included in a standard Freedom Holidays package?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Hotels with daily breakfast, Swiss Travel Pass or point-to-point rail tickets, key mountain excursions listed in your plan, and 24×7 assistance. Flights, visa fees, and personal expenses are clearly itemized.
+          </div>
+        </div>
+
+        <div class="glass-panel faq-item">
+          <button type="button" class="faq-q">
+            <span>What are the cancellation and date-change terms?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Cancellation and date changes follow transparent airline, rail, and hotel rules shared on your booking invoice prior to payment, with zero hidden agency penalties.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compact Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Freedom Holidays Pvt. Ltd.</strong>
+        <p>402, Peninsula Trade Centre, Lower Parel, Mumbai – 400013, Maharashtra, India</p>
+        <div class="footer-links">
+          <button type="button" data-policy="privacy">Privacy Policy</button>
+          <button type="button" data-policy="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+      <div>
+        <p><strong>Phone:</strong> <a href="tel:+912261234567" style="color:inherit;">+91 22 6123 4567</a></p>
+        <p><strong>WhatsApp:</strong> +91 98201 12233</p>
+        <p><strong>Email:</strong> care@freedomholidays.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right Call & WhatsApp (Appears on Scroll Down) -->
+  <div id="floatingContact" class="floating-contact" aria-label="Quick Call and WhatsApp">
+    <a href="tel:+912261234567" class="glass-btn btn-call">
+      <span>📞</span>
+      <span>Call Now</span>
+    </a>
+    <a
+      href="https://wa.me/919820112233?text=Hi%20Freedom%20Holidays%2C%20I%20would%20like%20a%20Switzerland%20quote."
+      target="_blank"
+      rel="noopener"
+      class="glass-btn btn-wa"
+    >
+      <span>💬</span>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+912261234567" class="glass-btn btn-call">📞 Call</a>
+    <a
+      href="https://wa.me/919820112233?text=Hi%20Freedom%20Holidays%2C%20please%20share%20a%20Switzerland%20quote."
+      target="_blank"
+      rel="noopener"
+      class="glass-btn btn-wa"
+    >
+      💬 WhatsApp
+    </a>
+    <button type="button" id="mobileGetQuoteBtn" class="glass-btn btn-primary">Get Quote</button>
+  </div>
+
+  <!-- Lead / Quote Modal -->
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-box">
+      <button type="button" id="closeQuoteModal" class="modal-close" aria-label="Close modal">×</button>
+      <h2 id="quoteModalTitle" style="font-family:'Plus Jakarta Sans',sans-serif; font-size:1.3rem; margin-bottom:4px;">
+        Get My Free Itinerary
+      </h2>
+      <p id="selectedPkgLabel" style="font-size:0.84rem; color:#42566d; margin-bottom:14px;">
+        Custom Switzerland Package Quote
+      </p>
+
+      <form id="modalLeadForm">
+        <input type="hidden" id="modalPkgInput" value="Custom Switzerland Package" />
+        <div class="form-group">
+          <label for="modalName" style="color:#0f2033; text-shadow:none;">Full Name *</label>
+          <input id="modalName" type="text" class="form-control" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="modalPhone" style="color:#0f2033; text-shadow:none;">WhatsApp / Mobile (+91) *</label>
+          <input
+            id="modalPhone"
+            type="tel"
+            class="form-control"
+            placeholder="+91 98201 12233"
+            pattern="^(\+91[\-\s]?)?[6-9]\d{9}$"
+            required
+          />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="modalCity" style="color:#0f2033; text-shadow:none;">Departure City</label>
+            <select id="modalCity" class="form-control">
+              <option value="Mumbai">Mumbai</option>
+              <option value="Delhi NCR">Delhi NCR</option>
+              <option value="Bengaluru">Bengaluru</option>
+              <option value="Hyderabad">Hyderabad</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Kochi">Kochi</option>
+              <option value="Ahmedabad">Ahmedabad</option>
+              <option value="Pune">Pune</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="modalMonth" style="color:#0f2033; text-shadow:none;">Travel Window</label>
+            <input id="modalMonth" type="text" class="form-control" placeholder="e.g. Apr 2027" />
+          </div>
+        </div>
+        <button type="submit" class="glass-btn btn-primary submit-btn">Get My Free Itinerary</button>
+        <div id="modalSuccess" class="form-success" style="color:#0f2033; text-shadow:none; background:rgba(22,163,74,0.14);">
+          Thank you! Your itinerary &amp; quote request has been logged. Our travel advisor will contact you shortly.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Policy Modal -->
+  <div id="policyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="modal-box">
+      <button type="button" id="closePolicyModal" class="modal-close" aria-label="Close policy">×</button>
+      <h2 id="policyTitle" style="font-family:'Plus Jakarta Sans',sans-serif; font-size:1.25rem; margin-bottom:10px;">
+        Privacy Policy
+      </h2>
+      <div id="policyBody" style="font-size:0.86rem; color:#334155; display:grid; gap:10px;"></div>
+    </div>
+  </div>
+
+  <script>
+    // Scroll sync: hide header Call/WA & show bottom-right floating Call/WA past 320px
+    const headerActions = document.getElementById('headerActions');
+    const floatingContact = document.getElementById('floatingContact');
+
+    function handleScrollSync() {
+      const scrolled = window.scrollY > 320;
+      headerActions.classList.toggle('scrolled-hidden', scrolled);
+      floatingContact.classList.toggle('visible', scrolled);
+    }
+
+    window.addEventListener('scroll', handleScrollSync, { passive: true });
+    handleScrollSync();
+
+    // Package Filter Tabs
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const pkgCards = document.querySelectorAll('.pkg-card');
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+        pkgCards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.display = match ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+
+    // Lead / Quote Modal Logic
+    const quoteModal = document.getElementById('quoteModal');
+    const closeQuoteModal = document.getElementById('closeQuoteModal');
+    const selectedPkgLabel = document.getElementById('selectedPkgLabel');
+    const modalPkgInput = document.getElementById('modalPkgInput');
+    const modalSuccess = document.getElementById('modalSuccess');
+
+    function openQuoteModalWith(pkgName) {
+      modalPkgInput.value = pkgName;
+      selectedPkgLabel.textContent = `Selected: ${pkgName}`;
+      modalSuccess.style.display = 'none';
+      quoteModal.classList.add('open');
+      document.getElementById('modalName').focus();
+    }
+
+    document.querySelectorAll('.open-quote-btn').forEach((btn) => {
+      btn.addEventListener('click', () => openQuoteModalWith(btn.dataset.pkg));
+    });
+
+    document.getElementById('mobileGetQuoteBtn').addEventListener('click', () => {
+      openQuoteModalWith('Switzerland Holiday Quote');
+    });
+
+    closeQuoteModal.addEventListener('click', () => quoteModal.classList.remove('open'));
+    quoteModal.addEventListener('click', (e) => {
+      if (e.target === quoteModal) quoteModal.classList.remove('open');
+    });
+
+    // Form Submissions
+    document.getElementById('heroLeadForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('heroSuccess').style.display = 'block';
+      e.target.reset();
+    });
+
+    document.getElementById('modalLeadForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      modalSuccess.style.display = 'block';
+      e.target.reset();
+    });
+
+    // Policy Modal Logic
+    const policyModal = document.getElementById('policyModal');
+    const policyTitle = document.getElementById('policyTitle');
+    const policyBody = document.getElementById('policyBody');
+
+    document.querySelectorAll('[data-policy]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.policy === 'privacy') {
+          policyTitle.textContent = 'Privacy Policy';
+          policyBody.innerHTML =
+            '<p>Freedom Holidays Pvt. Ltd. collects your name, contact details, and travel preferences solely to prepare your itinerary, quote, and booking assistance.</p><p>We never sell or rent your personal data to third parties. Contact care@freedomholidays.in for data requests.</p>';
+        } else {
+          policyTitle.textContent = 'Terms & Conditions';
+          policyBody.innerHTML =
+            '<p>Indicative INR prices vary with seasonal airfares, hotel availability, and forex rates until booked. Schengen visa approval remains at the sole discretion of the issuing embassy/consulate.</p><p>Airline, rail, and hotel cancellation rules apply as detailed on your final confirmation invoice.</p>';
+        }
+        policyModal.classList.add('open');
+      });
+    });
+
+    document.getElementById('closePolicyModal').addEventListener('click', () => policyModal.classList.remove('open'));
+    policyModal.addEventListener('click', (e) => {
+      if (e.target === policyModal) policyModal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
